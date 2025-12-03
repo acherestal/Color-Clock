@@ -41,6 +41,7 @@
   color: #888;
 }
 
+/*styles the date and time function. add red border */
 .card p {
   color: white;
   border: 1px solid red;

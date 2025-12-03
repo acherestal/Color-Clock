@@ -24,7 +24,9 @@ function App() {
           count is {count}
         </button>
         <p>
-          {format(new Date(), 'MM/dd/yyyy h:mm a')}
+          {format(new Date(), 'MM/dd/yyyy h:mm a')
+          //=> example 12/03/2025 12:40 PM
+          }
         </p>
       </div>
       <p className="read-the-docs">
